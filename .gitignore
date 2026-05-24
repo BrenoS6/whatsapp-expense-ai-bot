@@ -1,0 +1,32 @@
+# Logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# User data
+user_data/
+auth_info/
+
+# Build
+dist/
+build/
+
+# Cache
+.cache
+.parcel-cache
